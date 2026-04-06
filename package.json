@@ -1,0 +1,12 @@
+{
+  "name": "yplay",
+  "version": "1.0.0",
+  "description": "Complex backend based on chai aur code backend youtube playlist",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
